@@ -1,0 +1,13 @@
+[project]
+name = "test-ia"
+version = "1.0.0"
+description = "Agenda IA – Assistant intelligent de gestion de rendez-vous (dirigeant / secrétaire)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-adk[extensions]>=1.25.1",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.34.0",
+    "strawberry-graphql[fastapi]>=0.262.0",
+    "httpx>=0.28.0",
+]
